@@ -141,7 +141,7 @@
 
         <!-- Основная область -->
         <Grid Grid.Column="1" Margin="30">
-
+    
             <!-- Страница библиотеки -->
             <Grid x:Name="MainContentGrid">
                 <Grid.RowDefinitions>

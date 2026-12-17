@@ -159,6 +159,7 @@ namespace BookTracker.ViewModels
             }
 
             Books.Remove(book);
+            LoadStatistics();
         }
         public void LoadStatistics()
         {

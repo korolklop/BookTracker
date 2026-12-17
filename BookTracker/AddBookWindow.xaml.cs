@@ -77,7 +77,7 @@ namespace BookTracker
                 Year = year,
                 Pages = pages,
                 Status = (StatusComboBox.SelectedItem as ComboBoxItem)?.Content.ToString() ?? "Хочу прочитать",
-                DateAdded = DateTime.Now
+                
             };
 
             using (AppDbContext db = new AppDbContext())
@@ -99,12 +99,15 @@ namespace BookTracker
                 else
                 {
                     db.Books.Add(book);
+                    book.DateAdded = DateTime.Now;
                 }
 
                 db.SaveChanges();
             }
 
-            MessageBox.Show("Книга успешно добавлена!");
+            MessageBox.Show(_bookId.HasValue
+                ? "Книга успешно обновлена!"
+                : "Книга успешно добавлена!");
 
             DialogResult = true;
         }
