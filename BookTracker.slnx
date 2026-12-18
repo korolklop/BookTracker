@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="BookTracker.Tests/BookTracker.Tests.csproj" Id="9631d3f2-a31f-48a0-b8e7-2e3e7ccc1ffe" />
   <Project Path="BookTracker/BookTracker.csproj" Id="f2e983c1-8af2-4076-a39e-4858865cedb1" />
 </Solution>
